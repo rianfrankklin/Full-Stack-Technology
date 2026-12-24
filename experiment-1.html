@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 1 - Full Stack Technologies</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1,
+    h2 {
+      color: #1d4ed8;
+    }
+
+    h2 {
+      margin-top: 30px;
+      border-bottom: 2px solid #dbeafe;
+      padding-bottom: 6px;
+    }
+
+    code {
+      display: inline-block;
+      padding: 2px 6px;
+      background: #e5e7eb;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      color: #1d4ed8;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .back-link:hover,
+    .back-link:focus {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Experiment 1: Implementing and Installing Full Stack Technologies</h1>
+    <p>
+      A full stack application combines a client-side interface, a server-side
+      application, and a database. The technologies studied in this experiment
+      are used to build complete web applications.
+    </p>
+
+    <h2>Node.js</h2>
+    <p>
+      Node.js is a JavaScript runtime built on Chrome's V8 engine. It allows
+      JavaScript to run outside a browser and is commonly used to develop
+      server-side applications. It uses an event-driven, non-blocking I/O model,
+      which makes it suitable for applications that handle many concurrent
+      requests.
+    </p>
+    <p>Install Node.js from the official website, then verify it with:</p>
+    <p><code>node --version</code> and <code>npm --version</code></p>
+
+    <h2>Express.js</h2>
+    <p>
+      Express.js is a minimal and flexible Node.js web framework. It simplifies
+      the creation of routes, middleware, APIs, and HTTP servers. Express is
+      commonly used to build REST APIs that connect a frontend to a database.
+    </p>
+    <p>Create a project and install Express with:</p>
+    <p><code>npm init -y</code> and <code>npm install express</code></p>
+
+    <h2>Angular</h2>
+    <p>
+      Angular is a TypeScript-based framework developed by Google for building
+      single-page applications. It provides components, dependency injection,
+      routing, forms, and HTTP services. Angular applications are structured
+      with modules and reusable components.
+    </p>
+    <p>Install the Angular CLI and create a project with:</p>
+    <p><code>npm install -g @angular/cli</code> and <code>ng new my-app</code></p>
+
+    <h2>React.js</h2>
+    <p>
+      React.js is a JavaScript library developed by Meta for building user
+      interfaces. It uses reusable components and a virtual DOM to efficiently
+      update the interface. React applications often use state, props, hooks,
+      and routing to manage data and navigation.
+    </p>
+    <p>Create a React project with:</p>
+    <p><code>npm create vite@latest my-app -- --template react</code></p>
+
+    <h2>MongoDB</h2>
+    <p>
+      MongoDB is a NoSQL document database that stores data in flexible,
+      JSON-like documents called BSON. It is suitable for applications whose
+      data structure changes or grows over time. MongoDB databases contain
+      collections, and collections contain documents.
+    </p>
+    <p>
+      Install MongoDB Community Server locally or use MongoDB Atlas, a hosted
+      cloud database. Applications usually connect to MongoDB using a driver
+      such as Mongoose in a Node.js project.
+    </p>
+
+    <h2>Basic Full Stack Flow</h2>
+    <p>
+      A React or Angular frontend sends an HTTP request to an Express API.
+      The Express server processes the request and communicates with MongoDB.
+      MongoDB returns the requested data, Express sends an HTTP response, and
+      the frontend displays the result to the user.
+    </p>
+
+    <a class="back-link" href="index.html">Back to Experiment Index</a>
+  </main>
+</body>
+</html>
