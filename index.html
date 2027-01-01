@@ -3,87 +3,186 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Full Stack Experiments</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 40px 20px;
-      font-family: Arial, sans-serif;
-      background: #f4f7fb;
-      color: #1f2937;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    h1 {
-      text-align: center;
-      color: #1d4ed8;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: #ffffff;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    }
-
-    th,
-    td {
-      border: 1px solid #cbd5e1;
-      padding: 14px;
-      text-align: left;
-    }
-
-    th {
-      background: #1d4ed8;
-      color: #ffffff;
-    }
-
-    tbody tr:nth-child(even) {
-      background: #eff6ff;
-    }
-
-    a {
-      color: #1d4ed8;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    a:hover,
-    a:focus {
-      text-decoration: underline;
-    }
-  </style>
+  <title>Full Stack Technology Lab Record — Rian Frankklin F (2025503571)</title>
+  <meta name="description" content="Full Stack Technology laboratory experiment index by Rian Frankklin F (Reg. No. 2025503571), B.E. CSE, Madras Institute of Technology, Chromepet, Chennai.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Full Stack</h1>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-badge">FST</span>
+        <span>Full Stack Lab Record</span>
+      </a>
 
-    <table>
-      <thead>
-        <tr>
-          <th>Ex. No.</th>
-          <th>Date</th>
-          <th>Experiment Done</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>24-12-2026</td>
-          <td>
-            <a href="experiment-1.html?v=1">
-              Study on implementing/installing Node.js, Express, Angular, React.js, and MongoDB.
-            </a>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-sm no-print" id="themeToggle" aria-label="Toggle dark mode">
+          Dark Mode
+        </button>
+        <button type="button" class="btn btn-sm no-print" onclick="window.print()">
+          Print Index
+        </button>
+        <a href="https://github.com/rianfrankklin/Full-Stack-Technology" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary no-print">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div>
+          <span class="eyebrow">Academic Lab Journal · 2026</span>
+          <h1 class="hero-title">
+            Full Stack <em>Technology</em> Experiments.
+          </h1>
+          <p class="hero-lead">
+            A structured, documented laboratory index covering modern client-side frameworks,
+            server-side runtimes, REST APIs, and NoSQL databases — complete with setup steps,
+            architecture diagrams, and practical code references.
+          </p>
+        </div>
+
+        <aside class="student-card" aria-label="Student information">
+          <div class="student-card-head mono">
+            <span>Student Dossier</span>
+            <span>MIT · CSE</span>
+          </div>
+          <div class="student-row">
+            <span>Name</span>
+            <strong>Rian Frankklin F</strong>
+          </div>
+          <div class="student-row">
+            <span>Reg. No</span>
+            <strong class="reg-highlight">2025503571</strong>
+          </div>
+          <div class="student-row">
+            <span>Programme</span>
+            <strong>B.E. CSE · II Year</strong>
+          </div>
+          <div class="student-row">
+            <span>Campus</span>
+            <strong>MIT, Chromepet, Chennai</strong>
+          </div>
+        </aside>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-tile">
+          <div class="stat-val">01</div>
+          <div class="stat-label">Experiments Documented</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-val">05</div>
+          <div class="stat-label">Core Technologies Covered</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-val">24 Dec</div>
+          <div class="stat-label">Latest Lab Entry (2026)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="index-heading">
+      <div class="section-bar">
+        <h2 class="section-heading" id="index-heading">Experiment Index</h2>
+        <input
+          type="search"
+          id="expSearch"
+          class="search-input no-print"
+          placeholder="Filter by title, date, or technology..."
+          aria-label="Filter experiments"
+        >
+      </div>
+
+      <div class="exp-grid" id="expList">
+        <article class="exp-card" data-search="1 24-12-2026 node.js express angular react mongodb mean mern installation setup">
+          <div class="exp-num-box" aria-hidden="true">
+            <span>EX. NO</span>
+            <strong>01</strong>
+          </div>
+
+          <div>
+            <div class="exp-meta-line">
+              <span class="pill">24 Dec 2026</span>
+              <span class="pill pill-teal">Completed</span>
+              <span class="mono" style="color: var(--ink-muted);">Study &amp; Setup Lab</span>
+            </div>
+            <h3 class="exp-title">
+              <a href="experiment-1.html">
+                Study on Implementing and Installing Node.js, Express, Angular, React.js, and MongoDB
+              </a>
+            </h3>
+            <p class="exp-desc">
+              Detailed architectural overview, step-by-step installation commands, starter code
+              examples, Angular vs. React comparison, MEAN vs. MERN stack breakdown, and the
+              end-to-end full stack request–response cycle.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">Angular</span>
+              <span class="tag">React.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </div>
+
+          <a href="experiment-1.html" class="btn btn-primary">
+            Open Report →
+          </a>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        No experiments match your search. Clear the filter to view all entries.
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>Rian Frankklin F</strong> · Reg. No. <code>2025503571</code> · MIT Chromepet</span>
+      <span>
+        <a href="https://rianfrankklin-portfolio-74328166454.asia-south1.run.app" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/rianfrankklin/Full-Stack-Technology" target="_blank" rel="noopener noreferrer">Source Repo</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('themeToggle');
+      const saved = localStorage.getItem('fst_theme');
+      if (saved === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+        btn.textContent = 'Light Mode';
+      }
+      btn.addEventListener('click', function () {
+        const isDark = document.documentElement.dataset.theme === 'dark';
+        document.documentElement.dataset.theme = isDark ? 'light' : 'dark';
+        localStorage.setItem('fst_theme', isDark ? 'light' : 'dark');
+        btn.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+      });
+
+      const search = document.getElementById('expSearch');
+      const cards = Array.from(document.querySelectorAll('.exp-card'));
+      const empty = document.getElementById('emptyState');
+      search.addEventListener('input', function () {
+        const q = search.value.trim().toLowerCase();
+        let shown = 0;
+        cards.forEach(function (card) {
+          const hit = !q || card.dataset.search.includes(q);
+          card.style.display = hit ? '' : 'none';
+          if (hit) shown += 1;
+        });
+        empty.hidden = shown > 0;
+      });
+    })();
+  </script>
 </body>
 </html>
