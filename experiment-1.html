@@ -3,130 +3,470 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Experiment 1 - Full Stack Technologies</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 40px 20px;
-      font-family: Arial, sans-serif;
-      background: #f4f7fb;
-      color: #1f2937;
-      line-height: 1.6;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 30px;
-      background: #ffffff;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    }
-
-    h1,
-    h2 {
-      color: #1d4ed8;
-    }
-
-    h2 {
-      margin-top: 30px;
-      border-bottom: 2px solid #dbeafe;
-      padding-bottom: 6px;
-    }
-
-    code {
-      display: inline-block;
-      padding: 2px 6px;
-      background: #e5e7eb;
-      border-radius: 4px;
-      font-family: Consolas, monospace;
-    }
-
-    .back-link {
-      display: inline-block;
-      margin-top: 30px;
-      color: #1d4ed8;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .back-link:hover,
-    .back-link:focus {
-      text-decoration: underline;
-    }
-  </style>
+  <title>Ex. No. 01 — Full Stack Technologies | Rian Frankklin F (2025503571)</title>
+  <meta name="description" content="Detailed laboratory report for Experiment 1: Implementing and Installing Node.js, Express.js, Angular, React.js, and MongoDB by Rian Frankklin F (2025503571).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Experiment 1: Implementing and Installing Full Stack Technologies</h1>
-    <p>
-      A full stack application combines a client-side interface, a server-side
-      application, and a database. The technologies studied in this experiment
-      are used to build complete web applications.
-    </p>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-badge">01</span>
+        <span>← Experiment Index</span>
+      </a>
 
-    <h2>Node.js</h2>
-    <p>
-      Node.js is a JavaScript runtime built on Chrome's V8 engine. It allows
-      JavaScript to run outside a browser and is commonly used to develop
-      server-side applications. It uses an event-driven, non-blocking I/O model,
-      which makes it suitable for applications that handle many concurrent
-      requests.
-    </p>
-    <p>Install Node.js from the official website, then verify it with:</p>
-    <p><code>node --version</code> and <code>npm --version</code></p>
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-sm no-print" id="themeToggle">Dark Mode</button>
+        <button type="button" class="btn btn-sm btn-primary no-print" onclick="window.print()">
+          Print Report
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <h2>Express.js</h2>
-    <p>
-      Express.js is a minimal and flexible Node.js web framework. It simplifies
-      the creation of routes, middleware, APIs, and HTTP servers. Express is
-      commonly used to build REST APIs that connect a frontend to a database.
-    </p>
-    <p>Create a project and install Express with:</p>
-    <p><code>npm init -y</code> and <code>npm install express</code></p>
+  <main class="container">
+    <section class="hero" style="padding-bottom: 28px;">
+      <div class="hero-card">
+        <div>
+          <span class="eyebrow">Ex. No. 01 · 24 Dec 2026</span>
+          <h1 class="hero-title" style="font-size: clamp(1.75rem, 3.4vw, 2.55rem);">
+            Implementing &amp; Installing <em>Full Stack Technologies</em>
+          </h1>
+          <p class="hero-lead">
+            <strong>Aim:</strong> To study the architecture, core concepts, installation procedure,
+            and starter setup of five foundational full-stack web technologies —
+            <strong>Node.js</strong>, <strong>Express.js</strong>, <strong>Angular</strong>,
+            <strong>React.js</strong>, and <strong>MongoDB</strong> — and understand how they
+            communicate in a complete web application.
+          </p>
+        </div>
 
-    <h2>Angular</h2>
-    <p>
-      Angular is a TypeScript-based framework developed by Google for building
-      single-page applications. It provides components, dependency injection,
-      routing, forms, and HTTP services. Angular applications are structured
-      with modules and reusable components.
-    </p>
-    <p>Install the Angular CLI and create a project with:</p>
-    <p><code>npm install -g @angular/cli</code> and <code>ng new my-app</code></p>
+        <aside class="student-card" aria-label="Lab record details">
+          <div class="student-card-head mono">
+            <span>Lab Entry</span>
+            <span>Completed</span>
+          </div>
+          <div class="student-row">
+            <span>Student</span>
+            <strong>Rian Frankklin F</strong>
+          </div>
+          <div class="student-row">
+            <span>Reg. No</span>
+            <strong class="reg-highlight">2025503571</strong>
+          </div>
+          <div class="student-row">
+            <span>Date</span>
+            <strong>24-12-2026</strong>
+          </div>
+          <div class="student-row">
+            <span>Stack</span>
+            <strong>MEAN / MERN</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-    <h2>React.js</h2>
-    <p>
-      React.js is a JavaScript library developed by Meta for building user
-      interfaces. It uses reusable components and a virtual DOM to efficiently
-      update the interface. React applications often use state, props, hooks,
-      and routing to manage data and navigation.
-    </p>
-    <p>Create a React project with:</p>
-    <p><code>npm create vite@latest my-app -- --template react</code></p>
+    <div class="report-layout">
+      <nav class="toc no-print" aria-label="Table of contents">
+        <div class="toc-title mono">Contents</div>
+        <a href="#node">01 · Node.js</a>
+        <a href="#express">02 · Express.js</a>
+        <a href="#angular">03 · Angular</a>
+        <a href="#react">04 · React.js</a>
+        <a href="#mongodb">05 · MongoDB</a>
+        <a href="#compare">06 · Angular vs. React</a>
+        <a href="#flow">07 · Architecture Flow</a>
+        <a href="#result">08 · Result</a>
+      </nav>
 
-    <h2>MongoDB</h2>
-    <p>
-      MongoDB is a NoSQL document database that stores data in flexible,
-      JSON-like documents called BSON. It is suitable for applications whose
-      data structure changes or grows over time. MongoDB databases contain
-      collections, and collections contain documents.
-    </p>
-    <p>
-      Install MongoDB Community Server locally or use MongoDB Atlas, a hosted
-      cloud database. Applications usually connect to MongoDB using a driver
-      such as Mongoose in a Node.js project.
-    </p>
+      <div class="report-body">
+        <!-- 01 Node.js -->
+        <article class="topic-card" id="node">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 01 · Server Runtime</div>
+              <h2>Node.js</h2>
+            </div>
+            <span class="pill pill-teal">JavaScript Engine: V8</span>
+          </div>
+          <p>
+            <strong>Node.js</strong> is an open-source, cross-platform JavaScript runtime built on
+            Google Chrome&apos;s V8 engine. It allows developers to execute JavaScript outside the
+            browser for building scalable backend services, REST APIs, CLI tools, and real-time
+            applications.
+          </p>
+          <h3>Core Characteristics</h3>
+          <ul>
+            <li><strong>Event-Driven &amp; Non-Blocking I/O:</strong> Asynchronous operations (file reads, network calls, database queries) execute without blocking the main thread, enabling high concurrency.</li>
+            <li><strong>Single-Threaded Event Loop:</strong> Delegates heavy I/O work to the OS/libuv thread pool and invokes callbacks or Promises when completed.</li>
+            <li><strong>npm Ecosystem:</strong> Bundled with <em>Node Package Manager (npm)</em> for installing, versioning, and sharing reusable packages via <span class="inline-code">package.json</span>.</li>
+            <li><strong>Unified Language:</strong> Lets teams use JavaScript/TypeScript across both frontend and backend layers.</li>
+          </ul>
+          <h3>Installation &amp; Verification</h3>
+          <p>Download the LTS release from <strong>nodejs.org</strong> (or use <span class="inline-code">nvm</span>), then verify both Node.js and npm in a terminal:</p>
+          <div class="code-block">
+            <div class="code-bar"><span>Terminal — Verify</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre>node --version
+npm --version</pre>
+          </div>
+          <h3>Minimal HTTP Server Example</h3>
+          <div class="code-block">
+            <div class="code-bar"><span>server.mjs — Node.js HTTP</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre><span class="kw">import</span> http <span class="kw">from</span> <span class="str">'node:http'</span>;
 
-    <h2>Basic Full Stack Flow</h2>
-    <p>
-      A React or Angular frontend sends an HTTP request to an Express API.
-      The Express server processes the request and communicates with MongoDB.
-      MongoDB returns the requested data, Express sends an HTTP response, and
-      the frontend displays the result to the user.
-    </p>
+<span class="kw">const</span> server = http.createServer((req, res) =&gt; {
+  res.writeHead(200, { <span class="str">'Content-Type'</span>: <span class="str">'application/json'</span> });
+  res.end(JSON.stringify({ message: <span class="str">'Hello from Node.js'</span>, path: req.url }));
+});
 
-    <a class="back-link" href="index.html">Back to Experiment Index</a>
+server.listen(3000, () =&gt; console.log(<span class="str">'Running at http://localhost:3000'</span>));</pre>
+          </div>
+        </article>
+
+        <!-- 02 Express.js -->
+        <article class="topic-card" id="express">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 02 · Backend Framework</div>
+              <h2>Express.js</h2>
+            </div>
+            <span class="pill pill-teal">REST APIs &amp; Middleware</span>
+          </div>
+          <p>
+            <strong>Express.js</strong> is a minimal, unopinionated web application framework for
+            Node.js. While Node&apos;s built-in <span class="inline-code">http</span> module handles
+            low-level requests, Express provides clean routing, middleware chaining, JSON parsing,
+            and structured error handling.
+          </p>
+          <h3>Key Building Blocks</h3>
+          <ul>
+            <li><strong>Routing:</strong> Maps HTTP methods (<span class="inline-code">GET</span>, <span class="inline-code">POST</span>, <span class="inline-code">PUT</span>, <span class="inline-code">DELETE</span>) and URL paths to handler functions.</li>
+            <li><strong>Middleware Pipeline:</strong> Functions with access to <span class="inline-code">(req, res, next)</span> for logging, authentication, CORS, validation, and body parsing.</li>
+            <li><strong>Template &amp; Static Support:</strong> Can serve HTML views or static frontend builds directly alongside JSON endpoints.</li>
+          </ul>
+          <h3>Setup &amp; Starter API</h3>
+          <div class="code-block">
+            <div class="code-bar"><span>Terminal — Install</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre>mkdir fst-api &amp;&amp; cd fst-api
+npm init -y
+npm install express</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-bar"><span>app.js — Express REST Route</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre><span class="kw">const</span> express = require(<span class="str">'express'</span>);
+<span class="kw">const</span> app = express();
+app.use(express.json()); <span class="cmt">// Parse JSON request bodies</span>
+
+app.get(<span class="str">'/api/students'</span>, (req, res) =&gt; {
+  res.json([{ name: <span class="str">'Rian Frankklin F'</span>, regNo: <span class="str">'2025503571'</span> }]);
+});
+
+app.listen(8080, () =&gt; console.log(<span class="str">'Express listening on port 8080'</span>));</pre>
+          </div>
+        </article>
+
+        <!-- 03 Angular -->
+        <article class="topic-card" id="angular">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 03 · Frontend Framework</div>
+              <h2>Angular</h2>
+            </div>
+            <span class="pill">TypeScript · Google</span>
+          </div>
+          <p>
+            <strong>Angular</strong> is a full-featured, TypeScript-based framework developed by
+            Google for creating structured single-page applications (SPAs). It ships with built-in
+            tooling for routing, reactive forms, HTTP clients, testing, and dependency injection.
+          </p>
+          <h3>Core Concepts</h3>
+          <ul>
+            <li><strong>Component Architecture:</strong> Each UI unit combines a TypeScript class, an HTML template, and scoped CSS styles.</li>
+            <li><strong>Dependency Injection (DI):</strong> Decouples services (e.g., API calls) from components, improving maintainability and testability.</li>
+            <li><strong>Two-Way Data Binding:</strong> Synchronizes model data and form inputs automatically via <span class="inline-code">[(ngModel)]</span>.</li>
+            <li><strong>Angular CLI:</strong> Scaffolds projects, generates components/services, serves live previews, and builds optimized bundles.</li>
+          </ul>
+          <h3>Installation &amp; Component Example</h3>
+          <div class="code-block">
+            <div class="code-bar"><span>Terminal — Angular CLI</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre>npm install -g @angular/cli
+ng new fst-angular-app
+cd fst-angular-app
+ng serve</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-bar"><span>hello.component.ts — Standalone Component</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre><span class="kw">import</span> { Component } <span class="kw">from</span> <span class="str">'@angular/core'</span>;
+
+@Component({
+  selector: <span class="str">'app-hello'</span>,
+  standalone: <span class="kw">true</span>,
+  template: <span class="str">`&lt;h2&gt;Welcome, {{ student }}&lt;/h2&gt;`</span>
+})
+<span class="kw">export class</span> HelloComponent {
+  student = <span class="str">'Rian Frankklin F'</span>;
+}</pre>
+          </div>
+        </article>
+
+        <!-- 04 React.js -->
+        <article class="topic-card" id="react">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 04 · UI Library</div>
+              <h2>React.js</h2>
+            </div>
+            <span class="pill">JSX &amp; Virtual DOM · Meta</span>
+          </div>
+          <p>
+            <strong>React.js</strong> is a declarative JavaScript library developed by Meta for
+            building composable, fast user interfaces. Unlike batteries-included frameworks, React
+            focuses on the view layer and lets developers choose complementary tools for routing
+            and state management.
+          </p>
+          <h3>Core Concepts</h3>
+          <ul>
+            <li><strong>Virtual DOM:</strong> Maintains a lightweight in-memory representation of the DOM and updates only the minimal nodes that actually change.</li>
+            <li><strong>Reusable Components &amp; JSX:</strong> UIs are built from plain JavaScript functions returning HTML-like JSX syntax.</li>
+            <li><strong>Props &amp; State:</strong> <em>Props</em> pass read-only data downward; <em>state</em> (<span class="inline-code">useState</span>) tracks interactive local changes.</li>
+            <li><strong>Hooks:</strong> Functions like <span class="inline-code">useState</span> and <span class="inline-code">useEffect</span> add state and lifecycle logic without classes.</li>
+          </ul>
+          <h3>Installation &amp; Interactive Component</h3>
+          <div class="code-block">
+            <div class="code-bar"><span>Terminal — Vite + React</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre>npm create vite@latest fst-react-app -- --template react
+cd fst-react-app
+npm install
+npm run dev</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-bar"><span>Counter.jsx — React Hook Example</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre><span class="kw">import</span> { useState } <span class="kw">from</span> <span class="str">'react'</span>;
+
+<span class="kw">export function</span> Counter() {
+  <span class="kw">const</span> [count, setCount] = useState(0);
+  <span class="kw">return</span> (
+    &lt;button onClick={() =&gt; setCount(c =&gt; c + 1)}&gt;
+      Clicks: {count}
+    &lt;/button&gt;
+  );
+}</pre>
+          </div>
+        </article>
+
+        <!-- 05 MongoDB -->
+        <article class="topic-card" id="mongodb">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 05 · NoSQL Database</div>
+              <h2>MongoDB</h2>
+            </div>
+            <span class="pill pill-teal">Document Store · BSON</span>
+          </div>
+          <p>
+            <strong>MongoDB</strong> is a distributed, schema-flexible NoSQL database that stores
+            data as JSON-like binary documents (<strong>BSON</strong>). Instead of rigid tables and
+            joins, related data can live cleanly inside nested documents and arrays.
+          </p>
+          <h3>Hierarchy &amp; Advantages</h3>
+          <ul>
+            <li><strong>Database → Collection → Document:</strong> Roughly corresponds to SQL Database → Table → Row, without forcing identical columns on every record.</li>
+            <li><strong>Schema Flexibility:</strong> Ideal for evolving products, nested profiles, logs, and API-heavy apps speaking JSON natively.</li>
+            <li><strong>Deployment Choices:</strong> Run <em>MongoDB Community Server</em> locally or use <em>MongoDB Atlas</em> (managed cloud tier).</li>
+            <li><strong>Mongoose ODM:</strong> Adds structured schemas, validation, and type casting inside Node.js/Express apps.</li>
+          </ul>
+          <h3>Sample Document &amp; Mongoose Setup</h3>
+          <div class="code-block">
+            <div class="code-bar"><span>Terminal — Install &amp; Verify</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre>mongod --version
+npm install mongoose</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-bar"><span>student.model.js — Mongoose Schema</span><button type="button" class="copy-btn">Copy</button></div>
+            <pre><span class="kw">const</span> mongoose = require(<span class="str">'mongoose'</span>);
+
+<span class="kw">const</span> studentSchema = <span class="kw">new</span> mongoose.Schema({
+  name:  { type: String, required: <span class="kw">true</span> },
+  regNo: { type: String, required: <span class="kw">true</span>, unique: <span class="kw">true</span> },
+  dept:  { type: String, default: <span class="str">'CSE'</span> }
+});
+
+module.exports = mongoose.model(<span class="str">'Student'</span>, studentSchema);</pre>
+          </div>
+          <div class="callout">
+            <strong>Security note:</strong> Always store MongoDB connection URIs inside an
+            environment variable (<span class="inline-code">.env</span>) and never commit database
+            passwords to GitHub.
+          </div>
+        </article>
+
+        <!-- 06 Comparison Table -->
+        <article class="topic-card" id="compare">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 06 · Side-by-Side</div>
+              <h2>Angular vs. React.js</h2>
+            </div>
+            <span class="pill">Frontend Choices</span>
+          </div>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Aspect</th>
+                  <th>Angular</th>
+                  <th>React.js</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nature</td>
+                  <td>Complete opinionated framework</td>
+                  <td>Lightweight UI library</td>
+                </tr>
+                <tr>
+                  <td>Maintained By</td>
+                  <td>Google</td>
+                  <td>Meta</td>
+                </tr>
+                <tr>
+                  <td>Language</td>
+                  <td>TypeScript by default</td>
+                  <td>JavaScript (JSX) or TypeScript</td>
+                </tr>
+                <tr>
+                  <td>Data Binding</td>
+                  <td>Two-way binding supported</td>
+                  <td>Unidirectional (one-way) data flow</td>
+                </tr>
+                <tr>
+                  <td>DOM Strategy</td>
+                  <td>Real DOM with change detection</td>
+                  <td>Virtual DOM diffing</td>
+                </tr>
+                <tr>
+                  <td>Routing / Forms</td>
+                  <td>Built-in modules out of the box</td>
+                  <td>Added via libraries (e.g., React Router)</td>
+                </tr>
+                <tr>
+                  <td>Full Stack Name</td>
+                  <td><strong>MEAN</strong> (MongoDB, Express, Angular, Node)</td>
+                  <td><strong>MERN</strong> (MongoDB, Express, React, Node)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- 07 Architecture Flow -->
+        <article class="topic-card" id="flow">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 07 · End-to-End Cycle</div>
+              <h2>Full Stack Request–Response Flow</h2>
+            </div>
+            <span class="pill pill-teal">MEAN / MERN</span>
+          </div>
+          <p>
+            Every user action in a full-stack application travels across the client, server, and
+            database tiers before updating the screen:
+          </p>
+          <div class="flow-grid">
+            <div class="flow-step">
+              <div class="mono">Step 01</div>
+              <strong>Client UI</strong>
+              <span>React or Angular captures user input &amp; builds JSON</span>
+            </div>
+            <div class="flow-step gold">
+              <div class="mono">Step 02</div>
+              <strong>HTTP Request</strong>
+              <span>Fetch / Axios sends GET or POST to Express API</span>
+            </div>
+            <div class="flow-step">
+              <div class="mono">Step 03</div>
+              <strong>Express Server</strong>
+              <span>Middleware validates input &amp; routes request</span>
+            </div>
+            <div class="flow-step gold">
+              <div class="mono">Step 04</div>
+              <strong>MongoDB</strong>
+              <span>Mongoose reads or writes BSON documents</span>
+            </div>
+            <div class="flow-step">
+              <div class="mono">Step 05</div>
+              <strong>JSON → UI</strong>
+              <span>Express returns status + JSON; UI re-renders</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 08 Result -->
+        <article class="topic-card" id="result">
+          <div class="topic-head">
+            <div>
+              <div class="topic-index mono">Topic 08 · Summary</div>
+              <h2>Result &amp; Conclusion</h2>
+            </div>
+            <span class="pill pill-teal">Verified</span>
+          </div>
+          <div class="result-box">
+            <p style="margin: 0;">
+              <strong>Result:</strong> The architecture, core features, installation steps, and
+              starter usage of <strong>Node.js</strong>, <strong>Express.js</strong>,
+              <strong>Angular</strong>, <strong>React.js</strong>, and <strong>MongoDB</strong>
+              were successfully studied and documented, along with the differences between MEAN and
+              MERN stacks and the complete client–server–database request–response lifecycle.
+            </p>
+          </div>
+          <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px;" class="no-print">
+            <a href="index.html" class="btn btn-primary">← Back to Experiment Index</a>
+            <button type="button" class="btn" onclick="window.print()">Print / Save PDF</button>
+          </div>
+        </article>
+      </div>
+    </div>
   </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>Rian Frankklin F</strong> · Reg. No. <code>2025503571</code> · Ex. No. 01</span>
+      <span><a href="index.html">Experiment Index</a> &nbsp;·&nbsp; <a href="https://github.com/rianfrankklin/Full-Stack-Technology" target="_blank" rel="noopener noreferrer">GitHub Repo</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('themeToggle');
+      const saved = localStorage.getItem('fst_theme');
+      if (saved === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+        btn.textContent = 'Light Mode';
+      }
+      btn.addEventListener('click', function () {
+        const isDark = document.documentElement.dataset.theme === 'dark';
+        document.documentElement.dataset.theme = isDark ? 'light' : 'dark';
+        localStorage.setItem('fst_theme', isDark ? 'light' : 'dark');
+        btn.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+      });
+
+      document.querySelectorAll('.copy-btn').forEach(function (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          const pre = copyBtn.closest('.code-block').querySelector('pre');
+          const text = pre ? pre.textContent : '';
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(text).then(function () {
+              const old = copyBtn.textContent;
+              copyBtn.textContent = 'Copied ✓';
+              setTimeout(function () { copyBtn.textContent = old; }, 1400);
+            });
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
